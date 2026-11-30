@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T13:43:02.643640+10:00",
-  "generated_at_brisbane": "2026-11-29 13:43:02 UTC+10:00",
+  "generated_at": "2026-11-30T14:12:05.956175+10:00",
+  "generated_at_brisbane": "2026-11-30 14:12:05 UTC+10:00",
   "source": "theonsitemanager.com.au api/v1/listings.php",
-  "total_records": 489,
-  "active": 453,
+  "total_records": 486,
+  "active": 450,
   "unverified": 36,
   "new": 0,
   "duplicates": 34,
