@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T14:12:05.956175+10:00",
-  "generated_at_brisbane": "2026-11-30 14:12:05 UTC+10:00",
+  "generated_at": "2026-12-01T21:45:45.111381+10:00",
+  "generated_at_brisbane": "2026-12-01 21:45:45 UTC+10:00",
   "source": "theonsitemanager.com.au api/v1/listings.php",
-  "total_records": 486,
-  "active": 450,
+  "total_records": 484,
+  "active": 448,
   "unverified": 36,
-  "new": 0,
+  "new": 7,
   "duplicates": 34,
   "note": "price = total purchase price; business_price = total - unit_price; multiplier = business_price / net_income (the broker's figure)."
 }
